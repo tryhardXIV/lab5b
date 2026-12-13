@@ -44,9 +44,9 @@
 
 ## Результат роботи
 
-[Переглянути готовий вебсайт](https://tryhardxiv.github.io/lab5b/)
+[Готовий сайт](https://tryhardxiv.github.io/lab5b/)
 
-[Репозиторій проєкту](https://github.com/tryhardXIV/lab5b)
+[Репозиторій](https://github.com/tryhardXIV/lab5b)
 
 ## Скріншоти виконаної роботи
 
